@@ -12,8 +12,8 @@ Node.js 18.18 ou superior e npm.
 
 ## Instalação
 
-    git clone <URL-DO-REPOSITORIO>
-    cd lista-tarefas
+    git clone https://github.com/brenowiktor/Lista-de-Tarefas.git
+    cd Lista-de-Tarefas/lista-tarefas
     npm install
 
 ## Executar a aplicação
@@ -37,7 +37,7 @@ Para ver a cobertura:
 
 ## Estrutura
 
-    app/          páginas (App Router)
+    app/          páginas (equivalente a "pages" no App Router)
     components/   NovaTarefa e ListaDeTarefas
     hooks/        useContadorDeTarefas
     lib/          dados locais das tarefas
